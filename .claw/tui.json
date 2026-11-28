@@ -1,5 +1,5 @@
 {
-  "$schema": "https://claw.ai/tui.json",
+  "$schema": "https://claw.sc/tui.json",
   "plugin": [
     [
       "../",

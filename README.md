@@ -44,7 +44,7 @@ Example:
 
 ```json
 {
-  "$schema": "https://claw.ai/tui.json",
+  "$schema": "https://claw.sc/tui.json",
   "plugin": [
     [
       "oc-plugin-rainbow",
@@ -69,7 +69,7 @@ Point a TUI config at the package directory:
 
 ```json
 {
-  "$schema": "https://claw.ai/tui.json",
+  "$schema": "https://claw.sc/tui.json",
   "plugin": [["../../oc-plugin-rainbow", { "enabled": true }]]
 }
 ```
