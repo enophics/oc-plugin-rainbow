@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Git
+.gitignore
+
+# Claw local config
+.claw/
+
+# Assets (demo screenshots, not used at runtime)
+assets/

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://claw.ai/tui.json",
+  "plugin": [
+    [
+      "../",
+      {
+        "enabled": true
+      }
+    ]
+  ]
+}
