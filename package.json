@@ -30,8 +30,8 @@
   },
   "devDependencies": {
     "@claw-ai/plugin": "*",
-    "@opentui/core": "0.1.97",
-    "@opentui/solid": "0.1.97",
+    "@clawtui/core": "0.1.97",
+    "@clawtui/solid": "0.1.97",
     "@types/bun": "latest",
     "oxfmt": "0.41.0",
     "solid-js": "1.9.11",
@@ -39,8 +39,8 @@
   },
   "peerDependencies": {
     "@claw-ai/plugin": "*",
-    "@opentui/core": ">=0.1.97",
-    "@opentui/solid": ">=0.1.97",
+    "@clawtui/core": ">=0.1.97",
+    "@clawtui/solid": ">=0.1.97",
     "solid-js": "^1.9.11"
   },
   "engines": {

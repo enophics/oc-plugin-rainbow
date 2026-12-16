@@ -1,5 +1,5 @@
-/** @jsxImportSource @opentui/solid */
-import { TargetChannel, type OptimizedBuffer } from "@opentui/core";
+/** @jsxImportSource @clawtui/solid */
+import { TargetChannel, type OptimizedBuffer } from "@clawtui/core";
 import type { TuiPlugin, TuiPluginModule } from "@claw-ai/plugin/tui";
 import { createSignal } from "solid-js";
 import { LogoScreen } from "./logo-screen";

@@ -1,5 +1,5 @@
-/** @jsxImportSource @opentui/solid */
-import { useKeyboard } from "@opentui/solid";
+/** @jsxImportSource @clawtui/solid */
+import { useKeyboard } from "@clawtui/solid";
 import type { TuiPlugin } from "@claw-ai/plugin/tui";
 import { createMemo, createSignal } from "solid-js";
 

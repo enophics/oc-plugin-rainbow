@@ -1,8 +1,8 @@
-/** @jsxImportSource @opentui/solid */
-import { RGBA, TextAttributes } from "@opentui/core";
+/** @jsxImportSource @clawtui/solid */
+import { RGBA, TextAttributes } from "@clawtui/core";
 import type { TuiThemeCurrent } from "@claw-ai/plugin/tui";
 import { For, createMemo, type JSX } from "solid-js";
-import { useKeyboard } from "@opentui/solid";
+import { useKeyboard } from "@clawtui/solid";
 
 const logo = {
   left: [
